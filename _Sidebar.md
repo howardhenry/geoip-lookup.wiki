@@ -1,3 +1,5 @@
+* Set up
+  * [Environment Variables](https://github.com/howardhenry/geoip-lookup/wiki/Environment-Variables)
 * Development
   * [Code Style](https://github.com/howardhenry/geoip-lookup/wiki/Tests)
   * [Git Hooks](https://github.com/howardhenry/geoip-lookup/wiki/Git-Hooks)
