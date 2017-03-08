@@ -1,0 +1,1 @@
+The application has been configured to output _application_ and _request_ logs to the console. When `NODE_ENV` is set to `development`, logs will be printed in plain text. And, when `NODE_ENV` is set to `production`, logs will be printed as JSON.
