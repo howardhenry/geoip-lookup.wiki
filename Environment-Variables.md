@@ -1,4 +1,3 @@
-## Environment variables
 In development, you may add these variables to a convenience .env files in a directory, `envs` at the root of your project. Before starting the app in development, create the following files:
 - `./envs/dev.env`   // Dev
 - `./envs/prod.env`  // Prod
