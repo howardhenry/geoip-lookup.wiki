@@ -6,3 +6,11 @@
 * Start server
     - *dev*: `npm run start-dev`
     - *prod*: `npm run start-prod`
+
+### Other Tasks
+* Run unit tests (Mocha):
+    - *jUnit reporter*: `npm run test`
+    - *command line output*: `npm run test-cli`
+* Run code quality (eslint):
+    - *checkstyle reporter*: `npm run eslint`
+    - *command line reporter*: `npm run eslint-cli`
